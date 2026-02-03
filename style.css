@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: url(BG1.jpg) no-repeat center fixed;
+    background-size: cover;
+    color: antiquewhite;
+    line-height: 1.4;
+}
+header{
+    text-align: center;
+    align-items: start;
+    display: flex;
+    margin-left: 35%;
+    justify-content: space-between;
+}
+nav a, footer div a{
+    text-decoration: none;
+    color: #B22222;
+    margin:15px;
+}
+nav a:hover, footer div a:hover{
+    color: white;
+    border: 1px solid goldenrod;
+    background-color: #4169E1;
+    transform: scale(1.04);
+}
+#About img{
+    width: 180px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid cyan;
+    margin-bottom: 20px;
+}
+#About, #Project, #skill, footer h2{
+    margin: 20px 0 0 20px;
+}
+h2{
+  color: #228B22;
+}
+#About div p{
+    text-indent: 40px;
+    margin-left: 30px;
+}
+#pro-card{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.pro{
+    background: #252001;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 8px 7px 5px 0 rgba(37,32,1,0.45);
+    transition: transorm 10.5s;
+}
+.pro p{
+    padding-top: 10px;
+}
+.pro h3 {
+    text-align: center;
+}
+.pro:hover{
+    transform: scale(1.04);
+    cursor:pointer;
+}
+.Auto ul, .Soft ul{
+    display: flex;
+}
+li{
+    list-style-type: none;
+    margin-left: 40px;
+    border: 2px solid goldenrod;
+    background-color: #252001;
+    padding: 10px;
+}
+li:hover{
+    transform:scale(1.04);
+}
+footer{
+    border: 4px groove lightgray;
+    background-color: black;
+}
+footer div{
+    margin-top: 20px;
+    text-align: center;
+    line-height: 30px;
+}

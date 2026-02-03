@@ -1,0 +1,6 @@
+Semantic Tags - human & Machine readable way
+types of semantic tags - Header, Navigation, Article, Section, main, footer, aside, figure and figurecaption
+Non Semantic Tags - This is meaningless not tell anything about the content
+types of non semantic tags - <span> and <Div>
+Line height doesn't supports the px instead choose decimals following that 1
+anchor tag properties - href, target, title, download, hreflang, rel, type.
