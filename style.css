@@ -17,13 +17,14 @@ header{
 }
 nav a, footer div a{
     text-decoration: none;
-    color: #B22222;
+    color: yellowgreen;
     margin:15px;
 }
 nav a:hover, footer div a:hover{
     color: white;
+    font-weight: bolder;
     border: 1px solid goldenrod;
-    background-color: #4169E1;
+    background-color: dimgray;
     transform: scale(1.04);
 }
 #About img{
@@ -87,4 +88,5 @@ footer div{
     margin-top: 20px;
     text-align: center;
     line-height: 30px;
+
 }
